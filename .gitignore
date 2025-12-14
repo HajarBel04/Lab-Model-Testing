@@ -1,0 +1,22 @@
+# Ignore virtual environments
+venv/
+env/
+.env
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
+
+# Ignore Mac system files
+.DS_Store
+
+# Ignore large datasets and models
+*.h5
+*.pb
+*.pt
+*.pth
+*.onnx
+saved_model/
+dataset/
+data/
+model_data/
